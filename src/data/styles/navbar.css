@@ -1,0 +1,307 @@
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background-color: #2e7d32; /* green theme */
+  color: #fff;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  font-family: "Arial", sans-serif;
+  position: fixed;
+   z-index: 1000;
+   top: 0;
+  left: 0;
+  width: 100%;
+}
+
+/* LEFT: Logo + Search */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  color: #a8e6cf;
+}
+
+/* Search bar container */
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 5px;
+  padding: 4px 50px;
+  margin-left: 150px;
+  width: 450px;
+  transition: all 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search-container.focused {
+  width: 380px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.search-container input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 6px 30px 6px 10px;
+  border-radius: 50px;
+  font-size: 14px;
+  color: black;
+}
+
+.search-container .search-icon {
+  position: absolute;
+  right: 10px;
+  font-size: 16px;
+  color: #999;
+  pointer-events: none;
+  transition: color 0.3s ease;
+}
+
+.search-container.focused .search-icon {
+  color: #0f5f38;
+}
+
+/* RIGHT: nav links */
+.navbar-right {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.nav-item {
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 16px;
+  padding:10px 25px;
+  /* border-radius: 6px; */
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-item:hover {
+  background-color: #a8e6cf33; /* light hover */
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Categories dropdown */
+.categories {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background-color: #fff;
+  color: #333;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  min-width: 150px;
+  z-index: 100;
+  animation: dropdownFade 0.3s ease;
+}
+
+.dropdown-item {
+  padding: 8px 12px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.dropdown-item:hover {
+  background-color: #0f5f38;
+  color: #fff;
+}
+
+/* Dropdown animation */
+@keyframes dropdownFade {
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .navbar-left,
+  .navbar-right {
+    width: 100%;
+    justify-content: space-between;
+    margin: 0.2rem ;
+  }
+
+  .search-container {
+    width: 100%;
+  }
+}
+
+
+/* Ensure the dropdown container is horizontal */
+.categories .horizontal-dropdown {
+  display: flex !important;       /* flex for horizontal layout */
+  flex-wrap: nowrap;              /* prevent wrapping to next line */
+  gap: 10px;                      /* spacing between buttons */
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  position: absolute;
+  top: 100%;                      /* right below navbar */
+  left: 0;
+  z-index: 1000;
+  white-space: nowrap;
+  overflow-x: auto;               /* scroll if too wide */
+}
+
+/* Individual category buttons */
+.categories .horizontal-dropdown .dropdown-item {
+  padding: 5px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background-color: #f5f5f5;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;                 /* prevent shrinking in flex */
+  transition: all 0.2s ease;
+}
+
+.categories .horizontal-dropdown .dropdown-item:hover {
+  background-color: #4caf50;
+  color: white;
+  border-color: #4caf50;
+}
+/* Ensure main page content is not hidden behind fixed navbar/footer */
+body, .main-content {
+  padding-top: 70px;   /* height of navbar */
+  padding-bottom: 80px; /* height of footer */
+}
+
+/* Optional: if you have a container div wrapping each page */
+.page-container {
+  padding-top: 70px;
+  padding-bottom: 80px;
+}
+
+/* If you want smoother scrolling adjustments */
+html {
+  scroll-padding-top: 70px; /* ensures anchor links scroll correctly below navbar */
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  align-items: center;       /* vertically center all items */
+  justify-content: space-between; /* spread left and right sections */
+  padding: 0 20px;
+  height: 70px;
+   background-color: #2e7d32; /* green theme */
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Left section: logo + search */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* space between logo and search bar */
+}
+
+/* Right section: categories, wishlist, cart, logout */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* space between buttons/links */
+}
+
+/* Search container */
+.search-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.search-bar {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+
+/* Dropdown styling for categories */
+.categories {
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  min-width: 120px;
+  z-index: 1000;
+}
+
+.dropdown-item {
+  padding: 8px 12px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background-color: #e0f2f1;
+}
+
+/* Navbar buttons */
+.nav-item, .logout-btn {
+  display: flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 6px;
+ 
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-item:hover, .logout-btn:hover {
+  border-color: #2e7d32;
+  background-color: #e0f2f1;
+}

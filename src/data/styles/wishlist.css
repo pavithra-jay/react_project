@@ -1,0 +1,86 @@
+.wishlist-container {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.wishlist-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+}
+.wishlist-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.wishlist-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.wishlist-item div h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.wishlist-item div p {
+  margin: 0.3rem 0;
+  font-weight: 500;
+}
+
+.wishlist-item button {
+  margin-right: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  border: none;
+  background: #2e7d32;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+.wishlist-item button:hover {
+  background: #e53935;
+}
+.wishlist-item button:nth-child(2) {
+  background: #e53935;
+}
+.wishlist-item button:nth-child(2):hover {
+  background: #d32f2f;
+}
+
+.wishlist-item .remove-btn {
+  background: #e53935;
+  color: #fff;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.wishlist-item .remove-btn:hover {
+  background: #d32f2f;
+}
+
+/* Add to Cart button in Wishlist */
+.qty-controls button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #2e7d32;
+  background-color: #2e7d32;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.qty-controls button:hover {
+  background-color: #27632a;
+}

@@ -1,0 +1,111 @@
+/* ---------- Layout ---------- */
+.static-page {
+  max-width: 960px;
+  margin: 80px auto;
+  padding: 40px 28px;
+  min-height: 70vh;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+/* ---------- Headings ---------- */
+.static-page h1 {
+  font-size: 34px;
+  font-weight: 600;
+  margin-bottom: 22px;
+  color: #1b5e20;
+  position: relative;
+}
+
+.static-page h1::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #43a047;
+  margin-top: 8px;
+  border-radius: 2px;
+}
+
+/* ---------- Text ---------- */
+.static-page p {
+  font-size: 16.5px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 16px;
+}
+
+/* ---------- Lists ---------- */
+.static-page ul {
+  padding-left: 22px;
+  margin-top: 12px;
+}
+
+.static-page li {
+  font-size: 15.5px;
+  color: #555;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.static-page li::marker {
+  color: #43a047;
+}
+
+/* ---------- Contact Form ---------- */
+.contact-form {
+  margin-top: 30px;
+  max-width: 520px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  font-size: 14.5px;
+  border-radius: 6px;
+  border: 1px solid #d0d0d0;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #43a047;
+  box-shadow: 0 0 0 2px rgba(67, 160, 71, 0.15);
+}
+
+.contact-form textarea {
+  resize: none;
+}
+
+/* ---------- Buttons ---------- */
+.contact-form button {
+  padding: 12px 22px;
+  background: linear-gradient(135deg, #43a047, #2e7d32);
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.contact-form button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .static-page {
+    margin: 50px 16px;
+    padding: 28px 20px;
+  }
+
+  .static-page h1 {
+    font-size: 28px;
+  }
+}

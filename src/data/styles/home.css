@@ -1,0 +1,220 @@
+.home-container {
+  padding: 20px;
+}
+
+.home-container h2 {
+  margin-bottom: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+
+
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.2rem;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .products-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.ads, .product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.ad-card, .product-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+.ad-card:hover, .product-card:hover {
+  transform: translateY(-4px);
+}
+
+img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+}
+
+.home {
+  padding: 1rem;
+}
+
+/* Categories menu */
+.categories-menu {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+.category-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #f0f0f0;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.category-btn.active {
+  background: #7d3cff;
+  color: #fff;
+}
+
+
+.home-banner {
+  width: 100%;
+  height: 300px;
+  background: url('/images/banner.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-banner::after {
+  content: '';
+  position: absolute;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.4); /* dark overlay for text */
+}
+
+.banner-content {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  z-index: 1;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.banner-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.banner-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.banner-content button {
+  padding: 0.8rem 1.5rem;
+  background: #2e7d32;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+.banner-content button:hover {
+  background: #27632a;
+  transform: translateY(-2px);
+}
+
+/* Banner fade-in animation */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Banner Slider Container */
+.banner-slider {
+  width: 100%;
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+/* Slides wrapper */
+.banner-slides {
+  display: flex;
+  width: 400%; /* 4 slides */
+  height: 100%;
+  animation: slide 12s infinite;
+}
+
+/* Individual slide */
+.banner-slide {
+  width: 25%; /* 4 slides = 100% / 4 */
+  height: 100%;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.banner-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Slide content overlay */
+.banner-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-align: center;
+  z-index: 1;
+}
+
+.banner-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.banner-content p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.banner-content button {
+  padding: 0.8rem 1.5rem;
+  background: #2e7d32;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+.banner-content button:hover {
+  background: #27632a;
+  transform: translateY(-2px);
+}
+
+/* Keyframes for sliding */
+@keyframes slide {
+  0% { transform: translateX(0%); }
+  25% { transform: translateX(-25%); }
+  50% { transform: translateX(-50%); }
+  75% { transform: translateX(-75%); }
+  100% { transform: translateX(0%); }
+}

@@ -1,0 +1,50 @@
+
+
+/* In your global styles or App.css */
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+.app-container {
+  min-height: 100vh;      /* Full viewport height */
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;                /* Takes all remaining space */
+}
+
+/* Footer stays at bottom */
+footer.footer {
+  flex-shrink: 0;         /* Prevent footer from shrinking */
+}
+/* 1. Full page layout */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full viewport height */
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* 2. Main content grows between navbar and footer */
+.main-content {
+  flex: 1;              /* take all remaining space */
+  padding-top: 70px;    /* height of navbar */
+  padding-bottom: 20px; /* extra space above footer */
+}
+
+/* 3. Footer styling */
+.footer {
+  width: 100%;
+  background-color: #2e7d32;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;       /* full content visible */
+  box-sizing: border-box;
+}
